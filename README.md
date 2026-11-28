@@ -18,14 +18,16 @@
 <img src="https://img.shields.io/badge/VIBE-SAKURA%20DREAM-40283E?style=for-the-badge&logo=flower&logoColor=FFC4D9" alt="Sakura dream"/>
 <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-40283E?style=for-the-badge&logo=bookstack&logoColor=FFC4D9" alt="Always learning"/>
 
-<div class="profile-nav">
-  <a href="#about">🌸 About</a>
-  <a href="#toolkit">🧰 Toolkit</a>
-  <a href="#focus">🎯 Focus</a>
-  <a href="#projects">🚀 Projects</a>
-  <a href="#stats">📊 Stats</a>
-  <a href="#journey">🌱 Journey</a>
-  <a href="#connect">💌 Connect</a>
+<div align="center">
+
+<a href="#about"><img src="https://img.shields.io/badge/🌸_About-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#toolkit"><img src="https://img.shields.io/badge/🧰_Toolkit-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#focus"><img src="https://img.shields.io/badge/🎯_Focus-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#stats"><img src="https://img.shields.io/badge/📊_Stats-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#journey"><img src="https://img.shields.io/badge/🌱_Journey-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/💌_Connect-FFB6D9?style=for-the-badge&labelColor=251B29" /></a>
+
 </div>
 
 </div>
