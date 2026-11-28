@@ -137,6 +137,14 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 
 <br/>
 
+<h2 align="center">🌸 Featured Projects</h2>
+
+<div align="center">
+  <sub>Things I've built, designed, and experimented with.</sub>
+</div>
+
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -152,12 +160,6 @@ Personal portfolio and CV website with a modern design.
 </td>
 <td width="50%" valign="top">
 
-
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
 ### 📚 Khmer Ancient Library
 
 A digital library dedicated to Khmer classical and ancient literature.
@@ -167,6 +169,9 @@ A digital library dedicated to Khmer classical and ancient literature.
 </a>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### 🧩 404 Pages Collection
@@ -178,9 +183,6 @@ A collection of creative error pages and frontend experiments.
 </a>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 ### 🌐 Personal Website
@@ -192,6 +194,9 @@ My personal website for showcasing design and web development.
 </a>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### 💗 LoveShow
@@ -203,9 +208,6 @@ A creative web project with an interactive experience.
 </a>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 ### 🌸 ShowLove1
@@ -217,14 +219,14 @@ Another creative web experience.
 </a>
 
 </td>
-<td width="50%" valign="top">
-
 </tr>
 </table>
 
 <div align="center">
   <sub>🌸 Designed with creativity · Built with passion · ZRONG © 2026</sub>
 </div>
+
+
 
 
 <div align="center">
