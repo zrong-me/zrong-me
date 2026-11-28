@@ -154,7 +154,7 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 Personal portfolio and CV website with a modern design.
 
 <a href="https://github.com/zrong-me/nexoracv">
-<img src="https://img.shields.io/badge/Source_Code-DB75AA?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </td>
@@ -165,7 +165,7 @@ Personal portfolio and CV website with a modern design.
 A digital library dedicated to Khmer classical and ancient literature.
 
 <a href="https://khmerancientlibrary.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </td>
@@ -179,7 +179,7 @@ A digital library dedicated to Khmer classical and ancient literature.
 A collection of creative error pages and frontend experiments.
 
 <a href="https://github.com/getaway416-dotcom/404-Pages">
-<img src="https://img.shields.io/badge/Source_Code-DB75AA?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </td>
@@ -204,7 +204,7 @@ My personal website for showcasing design and web development.
 A creative web project with an interactive experience.
 
 <a href="https://loveshow.getaway416.workers.dev/">
-<img src="https://img.shields.io/badge/Visit_Website-FF9BCB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </td>
@@ -215,7 +215,7 @@ A creative web project with an interactive experience.
 Another creative web experience.
 
 <a href="https://showlove1.getaway416.workers.dev/">
-<img src="https://img.shields.io/badge/Visit_Website-FF9BCB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </td>
