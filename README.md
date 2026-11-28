@@ -18,7 +18,15 @@
 <img src="https://img.shields.io/badge/VIBE-SAKURA%20DREAM-40283E?style=for-the-badge&logo=flower&logoColor=FFC4D9" alt="Sakura dream"/>
 <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-40283E?style=for-the-badge&logo=bookstack&logoColor=FFC4D9" alt="Always learning"/>
 
-[🌸 About](#-about-me) · [🧰 Toolkit](#-technology-toolkit) · [🎯 Focus](#-what-im-learning) · [🚀 Projects](#-featured-projects) · [📊 Stats](#-github-statistics) · [🌱 Journey](#-my-learning-journey) · [💌 Connect](#-connect)
+<div class="profile-nav">
+  <a href="#about">🌸 About</a>
+  <a href="#toolkit">🧰 Toolkit</a>
+  <a href="#focus">🎯 Focus</a>
+  <a href="#projects">🚀 Projects</a>
+  <a href="#stats">📊 Stats</a>
+  <a href="#journey">🌱 Journey</a>
+  <a href="#connect">💌 Connect</a>
+</div>
 
 </div>
 
