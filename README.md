@@ -128,63 +128,104 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 - [ ] Add more Khmer reading resources to my library project
 - [ ] Write clearer documentation for my repositories
 
-## 🚀 Featured Projects
 
-<img src="images/borderseparator.gif" alt="line"/>
+<h2 align="center">🌸 Featured Projects</h2>
+
+<div align="center">
+  <sub>Things I've built, designed, and experimented with.</sub>
+</div>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Nexora CV
+### 💻 Nexora CV
 
-<img src="images/borderseparator.gif" alt="line"/>
+Personal portfolio and CV website with a modern design.
 
-<img src="images/nexoracv.jpg" width="100%" alt="Khmer Ancient Library"/>
-
-A digital reading project focused on Khmer classical and ancient literature.
-
-[**Visit website →**](https://khmerancientlibrary.vercel.app/)
+<a href="https://github.com/zrong-me/nexoracv">
+<img src="https://img.shields.io/badge/Source_Code-DB75AA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+<td width="50%" valign="top">
 
+
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 Khmer Ancient Library
 
-<img src="images/borderseparator.gif" alt="line"/>
+A digital library dedicated to Khmer classical and ancient literature.
 
-A digital reading project focused on Khmer classical and ancient literature.
-
-[**Visit website →**](https://khmerancientlibrary.vercel.app/)
+<a href="https://khmerancientlibrary.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧩 404 Pages Collection
 
-<img src="images/borderseparator.gif" alt="line"/>
+A collection of creative error pages and frontend experiments.
 
-A collection of custom error-page designs and front-end experiments.
+<a href="https://github.com/getaway416-dotcom/404-Pages">
+<img src="https://img.shields.io/badge/Source_Code-DB75AA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[**View repository →**](https://github.com/getaway416-dotcom/404-Pages)
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Personal Website
+
+My personal website for showcasing design and web development.
+
+<a href="https://personal.getaway416.workers.dev/">
+<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 Personal Website
+### 💗 LoveShow
 
-<img src="images/borderseparator.gif" alt="line"/>
+A creative web project with an interactive experience.
 
-A personal web space for exploring design, layout, and interaction ideas.
-
-[**Visit website →**](https://personal.getaway416.workers.dev/)
+<a href="https://loveshow.getaway416.workers.dev/">
+<img src="https://img.shields.io/badge/Visit_Website-FF9BCB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🌸 ShowLove1
+
+Another creative web experience.
+
+<a href="https://showlove1.getaway416.workers.dev/">
+<img src="https://img.shields.io/badge/Visit_Website-FF9BCB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+</tr>
 </table>
+
+<div align="center">
+  <sub>🌸 Designed with creativity · Built with passion · ZRONG © 2026</sub>
+</div>
+
 
 <div align="center">
 
