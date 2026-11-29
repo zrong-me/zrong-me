@@ -49,7 +49,7 @@
   <img src="tech startup.gif" width="45" alt="Animated sticker"/>
 </div>
 
-<h2 align="center">What I'm Learning</h2>
+<h2 align="center">About Me</h2>
 
 <img src="images/borderseparator.gif" alt="line"/>
 
