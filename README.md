@@ -274,7 +274,7 @@ Another creative web experience.
   <img src="images/borderseparator.gif" width="100%" alt="separator"/>
 </div>
 
-## 🌸 Mini Sticker Garden
+
 
 <div align="center">
 
