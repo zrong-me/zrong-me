@@ -132,8 +132,11 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 - [ ] Add more Khmer reading resources to my library project
 - [ ] Write clearer documentation for my repositories
 
+<img src="images/borderseparator.gif" alt="line"/>
 
+## 🌸 Featured Projects
 
+<img src="images/borderseparator.gif" alt="line"/>
 
 <div align="center">
   <a href="https://mypreject.getaway416.workers.dev/">
