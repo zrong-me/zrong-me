@@ -65,7 +65,7 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 
 > *Create with curiosity. Build with patience. Improve a little every day.*
 
-<img src="images/borderseparator.gif" alt="line"/>
+
 
 
 
