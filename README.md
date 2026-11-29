@@ -45,7 +45,7 @@
 
 <img src="images/borderseparator.gif" alt="line"/>
 
-## 🌸 About Me
+## <img src="https://lottiefiles.com/free-animation/about-us-team-5rfmeJXUle" width="28"/> What I'm Learning
 
 <img src="images/borderseparator.gif" alt="line"/>
 
