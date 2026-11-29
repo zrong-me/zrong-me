@@ -45,7 +45,11 @@
 
 <img src="images/borderseparator.gif" alt="line"/>
 
-## <img src="https://lottiefiles.com/free-animation/about-us-team-5rfmeJXUle" width="28"/> What I'm Learning
+<div align="center">
+  <img src="https://lottiefiles.com/free-animation/about-us-team-5rfmeJXUle" width="45" alt="Animated sticker"/>
+</div>
+
+<h2 align="center">What I'm Learning</h2>
 
 <img src="images/borderseparator.gif" alt="line"/>
 
