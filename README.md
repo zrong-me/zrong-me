@@ -133,13 +133,7 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 - [ ] Write clearer documentation for my repositories
 
 
-<h2 align="center">🌸 Featured Projects</h2>
 
-<div align="center">
-  <sub>Things I've built, designed, and experimented with.</sub>
-</div>
-
-<br/>
 
 <h2 align="center">🌸 Featured Projects</h2>
 
