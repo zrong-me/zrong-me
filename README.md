@@ -276,137 +276,61 @@ Another creative web experience.
   <img src="images/borderseparator.gif" width="100%" alt="separator"/>
 </div>
 
-<div align="center">
-
-<!-- 100 animated sticker slots -->
-
-<!-- Row 1 -->
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 1"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 2"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 3"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 4"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 5"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 6"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 7"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 8"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 9"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 10"/>
-
-<!-- Row 2 -->
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 11"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 12"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 13"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 14"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 15"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 16"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 17"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 18"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 19"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 20"/>
-
-<!-- Row 3 -->
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 21"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 22"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 23"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 24"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 25"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 26"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 27"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 28"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 29"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 30"/>
-
-<!-- Row 4 -->
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 31"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 32"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 33"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 34"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 35"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 36"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 37"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 38"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 39"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 40"/>
-
-<!-- Row 5 -->
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 41"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 42"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 43"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 44"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 45"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 46"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 47"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 48"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 49"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 50"/>
-
-<!-- Row 6 -->
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 51"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 52"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 53"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 54"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 55"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 56"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 57"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 58"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 59"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 60"/>
-
-<!-- Row 7 -->
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 61"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 62"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 63"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 64"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 65"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 66"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 67"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 68"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 69"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 70"/>
-
-<!-- Row 8 -->
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 71"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 72"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 73"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 74"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 75"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 76"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 77"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 78"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 79"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 80"/>
-
-<!-- Row 9 -->
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 81"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 82"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 83"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 84"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 85"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 86"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 87"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 88"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 89"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 90"/>
-
-<!-- Row 10 -->
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 91"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 92"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 93"/>
-<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="85" height="85" alt="Sticker 94"/>
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="85" height="85" alt="Sticker 95"/>
-<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="85" height="85" alt="Sticker 96"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="85" height="85" alt="Sticker 97"/>
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="85" height="85" alt="Sticker 98"/>
-<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="85" height="85" alt="Sakura 99"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="85" height="85" alt="Sticker 100"/>
-
-</div>
+## 🌸 Mini Sticker Garden
 
 <div align="center">
-  <br/>
-  <sub>🌸 100 Sticker Garden · Made with love · ZRONG © 2026</sub>
-  <br/>
-  <img src="images/borderseparator.gif" width="100%" alt="separator"/>
+
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35" height="35"/>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="35" height="35"/>
+<img src="https://media.tenor.com/YxIJa-laLSQAAAAm/cherry-blossom-cherry-blossoms.webp" width="35" height="35"/>
+
 </div>
 
 
