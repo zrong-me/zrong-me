@@ -46,7 +46,7 @@
 <img src="images/borderseparator.gif" alt="line"/>
 
 <div align="center">
-  <img src="https://lottiefiles.com/free-animation/about-us-team-5rfmeJXUle" width="45" alt="Animated sticker"/>
+  <img src="tech startup.gif" width="45" alt="Animated sticker"/>
 </div>
 
 <h2 align="center">What I'm Learning</h2>
