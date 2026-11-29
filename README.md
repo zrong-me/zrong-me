@@ -135,93 +135,10 @@ Hi, I'm **ZRONG** — an aspiring developer from Cambodia. I enjoy exploring tec
 
 
 
-<h2 align="center">🌸 Featured Projects</h2>
-
 <div align="center">
-  <sub>Things I've built, designed, and experimented with.</sub>
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Nexora CV
-
-Personal portfolio and CV website with a modern design.
-
-<a href="https://github.com/zrong-me/nexoracv">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 Khmer Ancient Library
-
-A digital library dedicated to Khmer classical and ancient literature.
-
-<a href="https://khmerancientlibrary.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 404 Pages Collection
-
-A collection of creative error pages and frontend experiments.
-
-<a href="https://github.com/getaway416-dotcom/404-Pages">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Personal Website
-
-My personal website for showcasing design and web development.
-
-<a href="https://personal.getaway416.workers.dev/">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💗 LoveShow
-
-A creative web project with an interactive experience.
-
-<a href="https://loveshow.getaway416.workers.dev/">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌸 ShowLove1
-
-Another creative web experience.
-
-<a href="https://showlove1.getaway416.workers.dev/">
-<img src="https://img.shields.io/badge/Live_Demo-FF9BCB?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-  <sub>🌸 Designed with creativity · Built with passion · ZRONG © 2026</sub>
+  <a href="https://mypreject.getaway416.workers.dev/">
+    <img src="https://img.shields.io/badge/🌐_OPEN_MY_WEBSITE-FF9BCB?style=for-the-badge" alt="Open My Website"/>
+  </a>
 </div>
 
 
